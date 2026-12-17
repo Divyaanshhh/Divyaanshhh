@@ -19,149 +19,149 @@ text{font-family:'Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif}
 <line x1="56" x2="1144" y1="218.7" y2="218.7" stroke="#1A343E"/><text x="46" y="222.7" font-size="11" text-anchor="end" fill="#8FA9AC">10</text>
 <line x1="56" x2="1144" y1="175.3" y2="175.3" stroke="#1A343E"/><text x="46" y="179.3" font-size="11" text-anchor="end" fill="#8FA9AC">20</text>
 <line x1="56" x2="1144" y1="132.0" y2="132.0" stroke="#1A343E"/><text x="46" y="136.0" font-size="11" text-anchor="end" fill="#8FA9AC">30</text>
-<rect class="bar" style="animation-delay:0.000s" x="56.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 24 Sep: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.012s" x="65.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 25 Sep: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.024s" x="75.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 26 Sep: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.036s" x="85.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 27 Sep: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.048s" x="94.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 28 Sep: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.060s" x="104.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 29 Sep: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.072s" x="114.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 30 Sep: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.084s" x="124.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 01 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.096s" x="133.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 02 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.108s" x="143.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 03 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.120s" x="153.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 04 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.132s" x="162.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 05 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.144s" x="172.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 06 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.156s" x="182.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 07 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.168s" x="192.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 08 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.180s" x="201.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 09 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.192s" x="211.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 10 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.204s" x="221.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 11 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.216s" x="230.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 12 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.228s" x="240.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 13 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.240s" x="250.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 14 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.252s" x="260.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 15 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.264s" x="269.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 16 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.276s" x="279.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 17 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.288s" x="289.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 18 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.300s" x="298.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 19 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.312s" x="308.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 20 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.324s" x="318.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 21 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.336s" x="328.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 22 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.348s" x="337.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 23 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.360s" x="347.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 24 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.372s" x="357.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 25 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.384s" x="366.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 26 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.396s" x="376.6" y="253.3" width="6.0" height="8.7" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Tue 27 Oct: 2 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.408s" x="386.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 28 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.420s" x="396.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 29 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.432s" x="405.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 30 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.444s" x="415.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 31 Oct: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.456s" x="425.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 01 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.468s" x="434.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 02 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.480s" x="444.6" y="244.7" width="6.0" height="17.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Tue 03 Nov: 4 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.492s" x="454.3" y="257.7" width="6.0" height="4.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Wed 04 Nov: 1 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.504s" x="464.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 05 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.516s" x="473.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 06 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.528s" x="483.4" y="257.7" width="6.0" height="4.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Sat 07 Nov: 1 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.540s" x="493.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 08 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.552s" x="502.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 09 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.564s" x="512.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 10 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.576s" x="522.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 11 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.588s" x="532.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 12 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.600s" x="541.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 13 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.612s" x="551.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 14 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.624s" x="561.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 15 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.636s" x="570.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 16 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.648s" x="580.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 17 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.660s" x="590.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 18 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.672s" x="600.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 19 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.684s" x="609.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 20 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.696s" x="619.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 21 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.708s" x="629.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 22 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.720s" x="638.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 23 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.732s" x="648.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 24 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.744s" x="658.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 25 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.756s" x="668.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 26 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.768s" x="677.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 27 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.780s" x="687.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 28 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.792s" x="697.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 29 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.804s" x="706.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 30 Nov: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.816s" x="716.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 01 Dec: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.828s" x="726.3" y="244.7" width="6.0" height="17.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Wed 02 Dec: 4 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.840s" x="736.0" y="210.0" width="6.0" height="52.0" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Thu 03 Dec: 12 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.852s" x="745.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 04 Dec: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.864s" x="755.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 05 Dec: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.876s" x="765.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 06 Dec: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.888s" x="774.9" y="210.0" width="6.0" height="52.0" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Mon 07 Dec: 12 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.900s" x="784.6" y="210.0" width="6.0" height="52.0" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Tue 08 Dec: 12 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.912s" x="794.3" y="184.0" width="6.0" height="78.0" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Wed 09 Dec: 18 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.924s" x="804.0" y="132.0" width="6.0" height="130.0" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Thu 10 Dec: 30 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.936s" x="813.7" y="257.7" width="6.0" height="4.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Fri 11 Dec: 1 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.948s" x="823.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 12 Dec: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.960s" x="833.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 13 Dec: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.972s" x="842.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 14 Dec: 0 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.984s" x="852.6" y="244.7" width="6.0" height="17.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Tue 15 Dec: 4 contributions</title></rect>
-<rect class="bar" style="animation-delay:0.996s" x="862.3" y="253.3" width="6.0" height="8.7" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Wed 16 Dec: 2 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.000s" x="56.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 25 Sep: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.012s" x="65.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 26 Sep: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.024s" x="75.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 27 Sep: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.036s" x="85.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 28 Sep: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.048s" x="94.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 29 Sep: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.060s" x="104.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 30 Sep: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.072s" x="114.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 01 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.084s" x="124.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 02 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.096s" x="133.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 03 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.108s" x="143.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 04 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.120s" x="153.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 05 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.132s" x="162.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 06 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.144s" x="172.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 07 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.156s" x="182.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 08 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.168s" x="192.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 09 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.180s" x="201.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 10 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.192s" x="211.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 11 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.204s" x="221.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 12 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.216s" x="230.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 13 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.228s" x="240.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 14 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.240s" x="250.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 15 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.252s" x="260.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 16 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.264s" x="269.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 17 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.276s" x="279.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 18 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.288s" x="289.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 19 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.300s" x="298.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 20 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.312s" x="308.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 21 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.324s" x="318.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 22 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.336s" x="328.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 23 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.348s" x="337.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 24 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.360s" x="347.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 25 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.372s" x="357.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 26 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.384s" x="366.9" y="253.3" width="6.0" height="8.7" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Tue 27 Oct: 2 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.396s" x="376.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 28 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.408s" x="386.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 29 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.420s" x="396.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 30 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.432s" x="405.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 31 Oct: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.444s" x="415.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 01 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.456s" x="425.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 02 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.468s" x="434.9" y="244.7" width="6.0" height="17.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Tue 03 Nov: 4 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.480s" x="444.6" y="257.7" width="6.0" height="4.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Wed 04 Nov: 1 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.492s" x="454.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 05 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.504s" x="464.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 06 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.516s" x="473.7" y="257.7" width="6.0" height="4.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Sat 07 Nov: 1 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.528s" x="483.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 08 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.540s" x="493.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 09 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.552s" x="502.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 10 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.564s" x="512.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 11 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.576s" x="522.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 12 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.588s" x="532.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 13 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.600s" x="541.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 14 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.612s" x="551.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 15 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.624s" x="561.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 16 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.636s" x="570.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 17 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.648s" x="580.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 18 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.660s" x="590.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 19 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.672s" x="600.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 20 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.684s" x="609.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 21 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.696s" x="619.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 22 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.708s" x="629.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 23 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.720s" x="638.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 24 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.732s" x="648.6" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Wed 25 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.744s" x="658.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 26 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.756s" x="668.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 27 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.768s" x="677.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 28 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.780s" x="687.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 29 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.792s" x="697.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 30 Nov: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.804s" x="706.9" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Tue 01 Dec: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.816s" x="716.6" y="244.7" width="6.0" height="17.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Wed 02 Dec: 4 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.828s" x="726.3" y="210.0" width="6.0" height="52.0" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Thu 03 Dec: 12 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.840s" x="736.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Fri 04 Dec: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.852s" x="745.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 05 Dec: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.864s" x="755.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 06 Dec: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.876s" x="765.1" y="210.0" width="6.0" height="52.0" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Mon 07 Dec: 12 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.888s" x="774.9" y="210.0" width="6.0" height="52.0" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Tue 08 Dec: 12 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.900s" x="784.6" y="184.0" width="6.0" height="78.0" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Wed 09 Dec: 18 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.912s" x="794.3" y="132.0" width="6.0" height="130.0" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Thu 10 Dec: 30 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.924s" x="804.0" y="257.7" width="6.0" height="4.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Fri 11 Dec: 1 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.936s" x="813.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sat 12 Dec: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.948s" x="823.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Sun 13 Dec: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.960s" x="833.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Mon 14 Dec: 0 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.972s" x="842.9" y="244.7" width="6.0" height="17.3" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Tue 15 Dec: 4 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.984s" x="852.6" y="253.3" width="6.0" height="8.7" rx="1.5" fill="#DCE9E8" fill-opacity="0.9"><title>Wed 16 Dec: 2 contributions</title></rect>
+<rect class="bar" style="animation-delay:0.996s" x="862.3" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#DCE9E8" fill-opacity="0.28"><title>Thu 17 Dec: 0 contributions</title></rect>
 <line x1="869.2" x2="869.2" y1="106" y2="270" stroke="#8FA9AC" stroke-dasharray="3 4"/>
-<rect class="bar" style="animation-delay:1.300s" x="872.0" y="239.2" width="6.0" height="22.8" rx="1.5" fill="#FF8A4C"><title>Thu 17 Dec: about 5.2 (80% range 5 to 5)</title></rect>
-<g class="wh" style="animation-delay:1.600s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="875.0" x2="875.0" y1="240.3" y2="239.2"/><line x1="872.4" x2="877.6" y1="239.2" y2="239.2"/></g>
-<rect class="bar" style="animation-delay:1.320s" x="881.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Fri 18 Dec: about 0.1 (80% range 0 to 0)</title></rect>
+<rect class="bar" style="animation-delay:1.300s" x="872.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Fri 18 Dec: about 0.1 (80% range 0 to 0)</title></rect>
+<g class="wh" style="animation-delay:1.600s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="875.0" x2="875.0" y1="262.0" y2="261.5"/><line x1="872.4" x2="877.6" y1="261.5" y2="261.5"/></g>
+<rect class="bar" style="animation-delay:1.320s" x="881.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sat 19 Dec: about 0.1 (80% range 0 to 0)</title></rect>
 <g class="wh" style="animation-delay:1.620s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="884.7" x2="884.7" y1="262.0" y2="261.5"/><line x1="882.1" x2="887.3" y1="261.5" y2="261.5"/></g>
-<rect class="bar" style="animation-delay:1.340s" x="891.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sat 19 Dec: about 0.1 (80% range 0 to 0)</title></rect>
-<g class="wh" style="animation-delay:1.640s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="894.4" x2="894.4" y1="262.0" y2="261.5"/><line x1="891.8" x2="897.0" y1="261.5" y2="261.5"/></g>
-<rect class="bar" style="animation-delay:1.360s" x="901.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sun 20 Dec: about 0.0 (80% range 0 to 0)</title></rect>
-<g class="wh" style="animation-delay:1.660s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="904.2" x2="904.2" y1="262.0" y2="262.0"/><line x1="901.6" x2="906.8" y1="262.0" y2="262.0"/></g>
-<rect class="bar" style="animation-delay:1.380s" x="910.9" y="255.5" width="6.0" height="6.5" rx="1.5" fill="#FF8A4C"><title>Mon 21 Dec: about 1.5 (80% range 1 to 2)</title></rect>
-<g class="wh" style="animation-delay:1.680s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="913.9" x2="913.9" y1="256.6" y2="255.5"/><line x1="911.3" x2="916.5" y1="255.5" y2="255.5"/></g>
-<rect class="bar" style="animation-delay:1.400s" x="920.6" y="250.1" width="6.0" height="11.9" rx="1.5" fill="#FF8A4C"><title>Tue 22 Dec: about 2.8 (80% range 2 to 3)</title></rect>
-<g class="wh" style="animation-delay:1.700s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="923.6" x2="923.6" y1="251.2" y2="250.1"/><line x1="921.0" x2="926.2" y1="250.1" y2="250.1"/></g>
-<rect class="bar" style="animation-delay:1.420s" x="930.3" y="248.5" width="6.0" height="13.5" rx="1.5" fill="#FF8A4C"><title>Wed 23 Dec: about 3.1 (80% range 3 to 3)</title></rect>
-<g class="wh" style="animation-delay:1.720s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="933.3" x2="933.3" y1="249.5" y2="248.5"/><line x1="930.7" x2="935.9" y1="248.5" y2="248.5"/></g>
-<rect class="bar" style="animation-delay:1.440s" x="940.0" y="239.2" width="6.0" height="22.8" rx="1.5" fill="#FF8A4C"><title>Thu 24 Dec: about 5.2 (80% range 5 to 5)</title></rect>
-<g class="wh" style="animation-delay:1.740s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="943.0" x2="943.0" y1="240.3" y2="239.2"/><line x1="940.4" x2="945.6" y1="239.2" y2="239.2"/></g>
-<rect class="bar" style="animation-delay:1.460s" x="949.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Fri 25 Dec: about 0.1 (80% range 0 to 0)</title></rect>
+<rect class="bar" style="animation-delay:1.340s" x="891.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sun 20 Dec: about 0.0 (80% range 0 to 0)</title></rect>
+<g class="wh" style="animation-delay:1.640s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="894.4" x2="894.4" y1="262.0" y2="262.0"/><line x1="891.8" x2="897.0" y1="262.0" y2="262.0"/></g>
+<rect class="bar" style="animation-delay:1.360s" x="901.1" y="255.5" width="6.0" height="6.5" rx="1.5" fill="#FF8A4C"><title>Mon 21 Dec: about 1.5 (80% range 1 to 2)</title></rect>
+<g class="wh" style="animation-delay:1.660s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="904.2" x2="904.2" y1="256.6" y2="255.5"/><line x1="901.6" x2="906.8" y1="255.5" y2="255.5"/></g>
+<rect class="bar" style="animation-delay:1.380s" x="910.9" y="250.1" width="6.0" height="11.9" rx="1.5" fill="#FF8A4C"><title>Tue 22 Dec: about 2.8 (80% range 2 to 3)</title></rect>
+<g class="wh" style="animation-delay:1.680s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="913.9" x2="913.9" y1="251.2" y2="250.1"/><line x1="911.3" x2="916.5" y1="250.1" y2="250.1"/></g>
+<rect class="bar" style="animation-delay:1.400s" x="920.6" y="248.5" width="6.0" height="13.5" rx="1.5" fill="#FF8A4C"><title>Wed 23 Dec: about 3.1 (80% range 3 to 3)</title></rect>
+<g class="wh" style="animation-delay:1.700s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="923.6" x2="923.6" y1="249.5" y2="248.5"/><line x1="921.0" x2="926.2" y1="248.5" y2="248.5"/></g>
+<rect class="bar" style="animation-delay:1.420s" x="930.3" y="239.2" width="6.0" height="22.8" rx="1.5" fill="#FF8A4C"><title>Thu 24 Dec: about 5.2 (80% range 5 to 5)</title></rect>
+<g class="wh" style="animation-delay:1.720s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="933.3" x2="933.3" y1="240.3" y2="239.2"/><line x1="930.7" x2="935.9" y1="239.2" y2="239.2"/></g>
+<rect class="bar" style="animation-delay:1.440s" x="940.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Fri 25 Dec: about 0.1 (80% range 0 to 0)</title></rect>
+<g class="wh" style="animation-delay:1.740s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="943.0" x2="943.0" y1="262.0" y2="261.5"/><line x1="940.4" x2="945.6" y1="261.5" y2="261.5"/></g>
+<rect class="bar" style="animation-delay:1.460s" x="949.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sat 26 Dec: about 0.1 (80% range 0 to 0)</title></rect>
 <g class="wh" style="animation-delay:1.760s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="952.7" x2="952.7" y1="262.0" y2="261.5"/><line x1="950.1" x2="955.3" y1="261.5" y2="261.5"/></g>
-<rect class="bar" style="animation-delay:1.480s" x="959.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sat 26 Dec: about 0.1 (80% range 0 to 0)</title></rect>
-<g class="wh" style="animation-delay:1.780s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="962.4" x2="962.4" y1="262.0" y2="261.5"/><line x1="959.8" x2="965.0" y1="261.5" y2="261.5"/></g>
-<rect class="bar" style="animation-delay:1.500s" x="969.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sun 27 Dec: about 0.0 (80% range 0 to 0)</title></rect>
-<g class="wh" style="animation-delay:1.800s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="972.2" x2="972.2" y1="262.0" y2="262.0"/><line x1="969.6" x2="974.8" y1="262.0" y2="262.0"/></g>
-<rect class="bar" style="animation-delay:1.520s" x="978.9" y="255.5" width="6.0" height="6.5" rx="1.5" fill="#FF8A4C"><title>Mon 28 Dec: about 1.5 (80% range 1 to 2)</title></rect>
-<g class="wh" style="animation-delay:1.820s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="981.9" x2="981.9" y1="256.6" y2="255.5"/><line x1="979.3" x2="984.5" y1="255.5" y2="255.5"/></g>
-<rect class="bar" style="animation-delay:1.540s" x="988.6" y="250.1" width="6.0" height="11.9" rx="1.5" fill="#FF8A4C"><title>Tue 29 Dec: about 2.8 (80% range 2 to 3)</title></rect>
-<g class="wh" style="animation-delay:1.840s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="991.6" x2="991.6" y1="251.2" y2="250.1"/><line x1="989.0" x2="994.2" y1="250.1" y2="250.1"/></g>
-<rect class="bar" style="animation-delay:1.560s" x="998.3" y="248.5" width="6.0" height="13.5" rx="1.5" fill="#FF8A4C"><title>Wed 30 Dec: about 3.1 (80% range 3 to 3)</title></rect>
-<g class="wh" style="animation-delay:1.860s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1001.3" x2="1001.3" y1="249.5" y2="248.5"/><line x1="998.7" x2="1003.9" y1="248.5" y2="248.5"/></g>
-<rect class="bar" style="animation-delay:1.580s" x="1008.0" y="239.2" width="6.0" height="22.8" rx="1.5" fill="#FF8A4C"><title>Thu 31 Dec: about 5.2 (80% range 5 to 5)</title></rect>
-<g class="wh" style="animation-delay:1.880s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1011.0" x2="1011.0" y1="240.3" y2="239.2"/><line x1="1008.4" x2="1013.6" y1="239.2" y2="239.2"/></g>
-<rect class="bar" style="animation-delay:1.600s" x="1017.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Fri 01 Jan: about 0.1 (80% range 0 to 0)</title></rect>
+<rect class="bar" style="animation-delay:1.480s" x="959.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sun 27 Dec: about 0.0 (80% range 0 to 0)</title></rect>
+<g class="wh" style="animation-delay:1.780s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="962.4" x2="962.4" y1="262.0" y2="262.0"/><line x1="959.8" x2="965.0" y1="262.0" y2="262.0"/></g>
+<rect class="bar" style="animation-delay:1.500s" x="969.1" y="255.5" width="6.0" height="6.5" rx="1.5" fill="#FF8A4C"><title>Mon 28 Dec: about 1.5 (80% range 1 to 2)</title></rect>
+<g class="wh" style="animation-delay:1.800s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="972.2" x2="972.2" y1="256.6" y2="255.5"/><line x1="969.6" x2="974.8" y1="255.5" y2="255.5"/></g>
+<rect class="bar" style="animation-delay:1.520s" x="978.9" y="250.1" width="6.0" height="11.9" rx="1.5" fill="#FF8A4C"><title>Tue 29 Dec: about 2.8 (80% range 2 to 3)</title></rect>
+<g class="wh" style="animation-delay:1.820s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="981.9" x2="981.9" y1="251.2" y2="250.1"/><line x1="979.3" x2="984.5" y1="250.1" y2="250.1"/></g>
+<rect class="bar" style="animation-delay:1.540s" x="988.6" y="248.5" width="6.0" height="13.5" rx="1.5" fill="#FF8A4C"><title>Wed 30 Dec: about 3.1 (80% range 3 to 3)</title></rect>
+<g class="wh" style="animation-delay:1.840s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="991.6" x2="991.6" y1="249.5" y2="248.5"/><line x1="989.0" x2="994.2" y1="248.5" y2="248.5"/></g>
+<rect class="bar" style="animation-delay:1.560s" x="998.3" y="239.2" width="6.0" height="22.8" rx="1.5" fill="#FF8A4C"><title>Thu 31 Dec: about 5.2 (80% range 5 to 5)</title></rect>
+<g class="wh" style="animation-delay:1.860s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1001.3" x2="1001.3" y1="240.3" y2="239.2"/><line x1="998.7" x2="1003.9" y1="239.2" y2="239.2"/></g>
+<rect class="bar" style="animation-delay:1.580s" x="1008.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Fri 01 Jan: about 0.1 (80% range 0 to 0)</title></rect>
+<g class="wh" style="animation-delay:1.880s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1011.0" x2="1011.0" y1="262.0" y2="261.5"/><line x1="1008.4" x2="1013.6" y1="261.5" y2="261.5"/></g>
+<rect class="bar" style="animation-delay:1.600s" x="1017.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sat 02 Jan: about 0.1 (80% range 0 to 0)</title></rect>
 <g class="wh" style="animation-delay:1.900s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1020.7" x2="1020.7" y1="262.0" y2="261.5"/><line x1="1018.1" x2="1023.3" y1="261.5" y2="261.5"/></g>
-<rect class="bar" style="animation-delay:1.620s" x="1027.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sat 02 Jan: about 0.1 (80% range 0 to 0)</title></rect>
-<g class="wh" style="animation-delay:1.920s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1030.4" x2="1030.4" y1="262.0" y2="261.5"/><line x1="1027.8" x2="1033.0" y1="261.5" y2="261.5"/></g>
-<rect class="bar" style="animation-delay:1.640s" x="1037.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sun 03 Jan: about 0.0 (80% range 0 to 0)</title></rect>
-<g class="wh" style="animation-delay:1.940s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1040.2" x2="1040.2" y1="262.0" y2="262.0"/><line x1="1037.6" x2="1042.8" y1="262.0" y2="262.0"/></g>
-<rect class="bar" style="animation-delay:1.660s" x="1046.9" y="255.5" width="6.0" height="6.5" rx="1.5" fill="#FF8A4C"><title>Mon 04 Jan: about 1.5 (80% range 1 to 2)</title></rect>
-<g class="wh" style="animation-delay:1.960s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1049.9" x2="1049.9" y1="256.6" y2="255.5"/><line x1="1047.3" x2="1052.5" y1="255.5" y2="255.5"/></g>
-<rect class="bar" style="animation-delay:1.680s" x="1056.6" y="250.1" width="6.0" height="11.9" rx="1.5" fill="#FF8A4C"><title>Tue 05 Jan: about 2.8 (80% range 2 to 3)</title></rect>
-<g class="wh" style="animation-delay:1.980s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1059.6" x2="1059.6" y1="251.2" y2="250.1"/><line x1="1057.0" x2="1062.2" y1="250.1" y2="250.1"/></g>
-<rect class="bar" style="animation-delay:1.700s" x="1066.3" y="248.5" width="6.0" height="13.5" rx="1.5" fill="#FF8A4C"><title>Wed 06 Jan: about 3.1 (80% range 3 to 3)</title></rect>
-<g class="wh" style="animation-delay:2.000s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1069.3" x2="1069.3" y1="249.5" y2="248.5"/><line x1="1066.7" x2="1071.9" y1="248.5" y2="248.5"/></g>
-<rect class="bar" style="animation-delay:1.720s" x="1076.0" y="239.2" width="6.0" height="22.8" rx="1.5" fill="#FF8A4C"><title>Thu 07 Jan: about 5.2 (80% range 5 to 5)</title></rect>
-<g class="wh" style="animation-delay:2.020s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1079.0" x2="1079.0" y1="240.3" y2="239.2"/><line x1="1076.4" x2="1081.6" y1="239.2" y2="239.2"/></g>
-<rect class="bar" style="animation-delay:1.740s" x="1085.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Fri 08 Jan: about 0.1 (80% range 0 to 0)</title></rect>
+<rect class="bar" style="animation-delay:1.620s" x="1027.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sun 03 Jan: about 0.0 (80% range 0 to 0)</title></rect>
+<g class="wh" style="animation-delay:1.920s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1030.4" x2="1030.4" y1="262.0" y2="262.0"/><line x1="1027.8" x2="1033.0" y1="262.0" y2="262.0"/></g>
+<rect class="bar" style="animation-delay:1.640s" x="1037.1" y="255.5" width="6.0" height="6.5" rx="1.5" fill="#FF8A4C"><title>Mon 04 Jan: about 1.5 (80% range 1 to 2)</title></rect>
+<g class="wh" style="animation-delay:1.940s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1040.2" x2="1040.2" y1="256.6" y2="255.5"/><line x1="1037.6" x2="1042.8" y1="255.5" y2="255.5"/></g>
+<rect class="bar" style="animation-delay:1.660s" x="1046.9" y="250.1" width="6.0" height="11.9" rx="1.5" fill="#FF8A4C"><title>Tue 05 Jan: about 2.8 (80% range 2 to 3)</title></rect>
+<g class="wh" style="animation-delay:1.960s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1049.9" x2="1049.9" y1="251.2" y2="250.1"/><line x1="1047.3" x2="1052.5" y1="250.1" y2="250.1"/></g>
+<rect class="bar" style="animation-delay:1.680s" x="1056.6" y="248.5" width="6.0" height="13.5" rx="1.5" fill="#FF8A4C"><title>Wed 06 Jan: about 3.1 (80% range 3 to 3)</title></rect>
+<g class="wh" style="animation-delay:1.980s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1059.6" x2="1059.6" y1="249.5" y2="248.5"/><line x1="1057.0" x2="1062.2" y1="248.5" y2="248.5"/></g>
+<rect class="bar" style="animation-delay:1.700s" x="1066.3" y="239.2" width="6.0" height="22.8" rx="1.5" fill="#FF8A4C"><title>Thu 07 Jan: about 5.2 (80% range 5 to 5)</title></rect>
+<g class="wh" style="animation-delay:2.000s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1069.3" x2="1069.3" y1="240.3" y2="239.2"/><line x1="1066.7" x2="1071.9" y1="239.2" y2="239.2"/></g>
+<rect class="bar" style="animation-delay:1.720s" x="1076.0" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Fri 08 Jan: about 0.1 (80% range 0 to 0)</title></rect>
+<g class="wh" style="animation-delay:2.020s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1079.0" x2="1079.0" y1="262.0" y2="261.5"/><line x1="1076.4" x2="1081.6" y1="261.5" y2="261.5"/></g>
+<rect class="bar" style="animation-delay:1.740s" x="1085.7" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sat 09 Jan: about 0.1 (80% range 0 to 0)</title></rect>
 <g class="wh" style="animation-delay:2.040s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1088.7" x2="1088.7" y1="262.0" y2="261.5"/><line x1="1086.1" x2="1091.3" y1="261.5" y2="261.5"/></g>
-<rect class="bar" style="animation-delay:1.760s" x="1095.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sat 09 Jan: about 0.1 (80% range 0 to 0)</title></rect>
-<g class="wh" style="animation-delay:2.060s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1098.4" x2="1098.4" y1="262.0" y2="261.5"/><line x1="1095.8" x2="1101.0" y1="261.5" y2="261.5"/></g>
-<rect class="bar" style="animation-delay:1.780s" x="1105.1" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sun 10 Jan: about 0.0 (80% range 0 to 0)</title></rect>
-<g class="wh" style="animation-delay:2.080s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1108.2" x2="1108.2" y1="262.0" y2="262.0"/><line x1="1105.6" x2="1110.8" y1="262.0" y2="262.0"/></g>
-<rect class="bar" style="animation-delay:1.800s" x="1114.9" y="255.5" width="6.0" height="6.5" rx="1.5" fill="#FF8A4C"><title>Mon 11 Jan: about 1.5 (80% range 1 to 2)</title></rect>
-<g class="wh" style="animation-delay:2.100s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1117.9" x2="1117.9" y1="256.6" y2="255.5"/><line x1="1115.3" x2="1120.5" y1="255.5" y2="255.5"/></g>
-<rect class="bar" style="animation-delay:1.820s" x="1124.6" y="250.1" width="6.0" height="11.9" rx="1.5" fill="#FF8A4C"><title>Tue 12 Jan: about 2.8 (80% range 2 to 3)</title></rect>
-<g class="wh" style="animation-delay:2.120s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1127.6" x2="1127.6" y1="251.2" y2="250.1"/><line x1="1125.0" x2="1130.2" y1="250.1" y2="250.1"/></g>
-<rect class="bar" style="animation-delay:1.840s" x="1134.3" y="248.5" width="6.0" height="13.5" rx="1.5" fill="#FF8A4C"><title>Wed 13 Jan: about 3.1 (80% range 3 to 3)</title></rect>
-<g class="wh" style="animation-delay:2.140s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1137.3" x2="1137.3" y1="249.5" y2="248.5"/><line x1="1134.7" x2="1139.9" y1="248.5" y2="248.5"/></g>
-<text x="56.0" y="286" font-size="12" text-anchor="start" fill="#8FA9AC">Sep 24</text>
+<rect class="bar" style="animation-delay:1.760s" x="1095.4" y="260.5" width="6.0" height="1.5" rx="1.5" fill="#FF8A4C"><title>Sun 10 Jan: about 0.0 (80% range 0 to 0)</title></rect>
+<g class="wh" style="animation-delay:2.060s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1098.4" x2="1098.4" y1="262.0" y2="262.0"/><line x1="1095.8" x2="1101.0" y1="262.0" y2="262.0"/></g>
+<rect class="bar" style="animation-delay:1.780s" x="1105.1" y="255.5" width="6.0" height="6.5" rx="1.5" fill="#FF8A4C"><title>Mon 11 Jan: about 1.5 (80% range 1 to 2)</title></rect>
+<g class="wh" style="animation-delay:2.080s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1108.2" x2="1108.2" y1="256.6" y2="255.5"/><line x1="1105.6" x2="1110.8" y1="255.5" y2="255.5"/></g>
+<rect class="bar" style="animation-delay:1.800s" x="1114.9" y="250.1" width="6.0" height="11.9" rx="1.5" fill="#FF8A4C"><title>Tue 12 Jan: about 2.8 (80% range 2 to 3)</title></rect>
+<g class="wh" style="animation-delay:2.100s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1117.9" x2="1117.9" y1="251.2" y2="250.1"/><line x1="1115.3" x2="1120.5" y1="250.1" y2="250.1"/></g>
+<rect class="bar" style="animation-delay:1.820s" x="1124.6" y="248.5" width="6.0" height="13.5" rx="1.5" fill="#FF8A4C"><title>Wed 13 Jan: about 3.1 (80% range 3 to 3)</title></rect>
+<g class="wh" style="animation-delay:2.120s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1127.6" x2="1127.6" y1="249.5" y2="248.5"/><line x1="1125.0" x2="1130.2" y1="248.5" y2="248.5"/></g>
+<rect class="bar" style="animation-delay:1.840s" x="1134.3" y="239.2" width="6.0" height="22.8" rx="1.5" fill="#FF8A4C"><title>Thu 14 Jan: about 5.2 (80% range 5 to 5)</title></rect>
+<g class="wh" style="animation-delay:2.140s" stroke="#FF8A4C" stroke-width="1.3" stroke-opacity="0.7"><line x1="1137.3" x2="1137.3" y1="240.3" y2="239.2"/><line x1="1134.7" x2="1139.9" y1="239.2" y2="239.2"/></g>
+<text x="56.0" y="286" font-size="12" text-anchor="start" fill="#8FA9AC">Sep 25</text>
 <text x="869.2" y="286" font-size="12" text-anchor="middle" fill="#8FA9AC">today</text>
-<text x="1140.0" y="286" font-size="12" text-anchor="end" fill="#8FA9AC">Jan 13</text>
-<text x="56" y="316" font-size="12" fill="#8FA9AC">Replayed from 41 past weeks: average error 0.52 commits a day, 4% lower than guessing a flat average (0.54).</text>
+<text x="1140.0" y="286" font-size="12" text-anchor="end" fill="#8FA9AC">Jan 14</text>
+<text x="56" y="316" font-size="12" fill="#8FA9AC">Replayed from 41 past weeks: average error 0.54 commits a day, 4% lower than guessing a flat average (0.56).</text>
 </svg>
